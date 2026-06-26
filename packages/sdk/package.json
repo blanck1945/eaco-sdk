@@ -1,0 +1,32 @@
+{
+  "name": "@virtualsnake9/eaco-sdk",
+  "version": "0.1.0",
+  "description": "Cliente HTTP para Éaco — solicitudes, aprobaciones y autorización dinámica",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "AGENTS.md"],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "publishConfig": { "access": "public" },
+  "dependencies": {
+    "@virtualsnake9/eaco-shared": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "typescript": "^5.8.3"
+  },
+  "engines": { "node": ">=20" },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/blanck1945/eaco-sdk.git",
+    "directory": "packages/sdk"
+  }
+}

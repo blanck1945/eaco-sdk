@@ -1,0 +1,9 @@
+{
+  "name": "eaco-sdk-monorepo",
+  "private": true,
+  "scripts": {
+    "build": "pnpm -r run build"
+  },
+  "packageManager": "pnpm@9.15.0",
+  "engines": { "node": ">=20" }
+}

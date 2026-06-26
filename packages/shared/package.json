@@ -1,0 +1,21 @@
+{
+  "name": "@virtualsnake9/eaco-shared",
+  "version": "0.1.0",
+  "description": "Tipos y schemas compartidos del ecosistema Éaco",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "publishConfig": { "access": "public" },
+  "dependencies": { "zod": "^3.24.2" },
+  "devDependencies": { "typescript": "^5.8.3" },
+  "engines": { "node": ">=20" },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/blanck1945/eaco-sdk.git",
+    "directory": "packages/shared"
+  }
+}
